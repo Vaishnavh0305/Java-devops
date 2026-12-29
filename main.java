@@ -4,6 +4,5 @@ public class main {
         System.out.println("Welcome");
         System.out.println("Hi");
         System.out.println("Hello121");
-        System.out.println("Hello12wqdhciuwjn;1");
     }
 }
